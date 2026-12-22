@@ -9,7 +9,7 @@ A childhood ambition turned into an engineering project focused on high-power el
 
 | Specification | Value |
 |:---------|:--------------|
-| Maximum Velocity | 40 m/s (90 mph) |
+| Maximum Velocity | ~42 m/s (150 km/h) |
 | Projectile | Ø4.9 × 60 mm headless steel pin |
 | Energy Storage | 2 × 548 J (6200 µF @ 420 V) |
 | Charging System | Dual 500 W flyback converters |

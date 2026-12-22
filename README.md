@@ -48,8 +48,8 @@ I started off by grouping most of the components by function, according to their
 Weeks after, here's how the final PCB looks like:
 <img width="5457" height="2130" alt="PCB_COILGUN_V1 0_RevA" src="https://github.com/user-attachments/assets/04aeb93b-a32d-4603-9c41-8cbdd585af8a" />
 
-And the layers Top & Middle-1 (image below). The only ratsnest lines left visible are those between the board-to-board connectors.<br>
-Key challenge: tight high-power layout around the IGBT stage (flyback transformer, 420 V / 300 A pulses). Managing creepage, clearance, and EMI within a few cm was critical, particularly to shield the ICs located right behind the transformer.
+Key challenge: tight high-power layout around the IGBT stages (flyback transformer, 420 V / 300 A pulses). Managing creepage, clearance, and EMI within a few square cm was critical, particularly to shield the ICs located right behind the transformer.
+Top & Middle-1 layers are shown below. The only ratsnest lines left visible are those between the board-to-board connectors:<br>
 <img width="2420" height="1059" alt="Top" src="https://github.com/user-attachments/assets/756fa924-9bf4-4522-bda4-f2f60f67deb1" />
 <img width="2420" height="1058" alt="Mid-1" src="https://github.com/user-attachments/assets/bcf9f976-3fc8-4e60-b811-010a56b039d9" />
 

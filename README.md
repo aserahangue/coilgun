@@ -48,7 +48,9 @@ I started off by grouping most of the components by function, according to their
 Weeks after, here's how the final PCB looks like:
 <img width="5457" height="2130" alt="PCB_COILGUN_V1 0_RevA" src="https://github.com/user-attachments/assets/5a1c153d-648e-4dde-9daa-d003ec5140ef" />
 
-With the completed routing - layers Top & Middle-1. The only ratsnest lines left visible are those between the board-to-board connectors:
+With the completed routing - layers Top & Middle-1. The only ratsnest lines left visible are those between the board-to-board connectors (image below).
+The main design challenge was the PCB layout around the IGBT stage (flyback transformer, 420 V discharge, and >300 A peaks over a few ms). Fitting 2×2 IGBTs with millimeter pin spacing into a few square centimeters required strict EMI control, especially with sensitive ICs placed directly behind the transformer.
+
 <img width="1133" height="493" alt="Coilgun PCB Top" src="https://github.com/user-attachments/assets/a5d324cb-e90b-4029-b14e-254d5d7f5301" />
 <img width="1133" height="493" alt="Coilgun PCB Mid1" src="https://github.com/user-attachments/assets/f9a05369-f856-4ce3-b21d-89e8c1a4f438" />
 

@@ -68,7 +68,7 @@ I also printed fully assembled mockups before sending the PCBs for fabrication t
 
 For the moment, tests have only been conducted on the very first version of the launcher :
 
-<img width="4000" height="2252" alt="20261219_164009" src="https://github.com/user-attachments/assets/a69bb490-aa1c-4f01-a30e-357e5d827b66" />
+<img width="4000" height="1696" alt="20261219_164009" src="https://github.com/user-attachments/assets/32fe7e81-bf9a-4a54-957e-1ea6b6396531" />
 
 Preliminary 400 V tests reached up to 150 km/h (~5 J) depending on axial projectile placement, before implementing IGBT turn-off control to mitigate suck-back drag, in a single-stage configuration.
 

@@ -1,4 +1,4 @@
-# 2-stages Electromagnetic Gun
+# 2-stage Electromagnetic Launcher
 
 <img width="904" height="511" alt="Fusion360 - Coilgun 3D design (left side)" src="https://github.com/user-attachments/assets/cd66c6b0-bbf0-42b3-9d6a-43903eeccddc" />
 

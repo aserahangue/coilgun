@@ -57,8 +57,10 @@ Top & Middle-1 layers are shown below. The only ratsnest lines left visible are 
 
 ## Mechanical Design
 
-After exporting the STEP model of the combined PCB, I split it into two separate boards and imported them into the cannon's 3D model to refine its mechanical design. (**TODO: REPLACE IMG**)
-<img width="941" height="494" alt="Fusion360 - PCB in 3D design" src="https://github.com/user-attachments/assets/09884cce-3f6e-4364-9156-f6fc9d529ca9" />
+After exporting the STEP model of the combined PCB, I split it into two separate boards and imported them into the cannon's 3D model to refine its mechanical design.<br>
+On that note, we can see that the launcher's 3D model will need minor adjustments to fit the IGBT's.
+
+<img width="1840" height="842" alt="Capture d&#39;écran 2026-12-23 023303" src="https://github.com/user-attachments/assets/9716f379-87e9-4dc8-9e32-8fc2f515beb2" />
 
 I also printed fully assembled mockups before sending the PCBs for fabrication to ensure they would integrate properly:
 <img width="1931" height="809" alt="Capture d&#39;écran 2026-12-23 020924" src="https://github.com/user-attachments/assets/4ca0dbad-5203-448e-8312-67be766aa5bb" />
@@ -71,7 +73,7 @@ For the moment, tests have only been conducted on the very first version of the 
 
 <img width="4000" height="1696" alt="20261219_164009" src="https://github.com/user-attachments/assets/32fe7e81-bf9a-4a54-957e-1ea6b6396531" />
 
-Preliminary 400 V tests reached up to 150 km/h (~5 J) depending on axial projectile placement, before implementing IGBT turn-off control to mitigate suck-back drag, in a single-stage configuration.
+Preliminary 350 V tests reached up to 150 km/h (~5 J) depending on axial projectile placement, before implementing IGBT turn-off control to mitigate suck-back drag, in a single-stage configuration.
 
 
 ## Software

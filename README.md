@@ -61,7 +61,7 @@ After exporting the STEP model of the combined PCB, I split it into two separate
 On that note, we can see that the launcher's 3D model will need minor adjustments to fit the IGBT's.
 
 <img width="1840" height="842" alt="Capture d&#39;écran 2026-12-23 023303" src="https://github.com/user-attachments/assets/9716f379-87e9-4dc8-9e32-8fc2f515beb2" />
-
+<br>
 I also printed fully assembled mockups before sending the PCBs for fabrication to ensure they would integrate properly:
 <img width="1931" height="809" alt="Capture d&#39;écran 2026-12-23 020924" src="https://github.com/user-attachments/assets/4ca0dbad-5203-448e-8312-67be766aa5bb" />
 

@@ -7,7 +7,7 @@
 A childhood ambition turned into an engineering project focused on high-power electronics and embedded systems.
 
 
-| Specification | Value |
+| Parameter | Value |
 |:---------|:--------------|
 | Maximum Velocity | ~42 m/s (150 km/h) |
 | Projectile | Ø4.9 × 60 mm headless steel pin |

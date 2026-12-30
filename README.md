@@ -10,11 +10,11 @@ A childhood ambition turned into an engineering project focused on high-power el
 | Parameter | Value |
 |:---------|:--------------|
 | Maximum Velocity | ~25 m/s (90 km/h) |
-| Projectile | 8.2g g | Ø4.9 × 60 mm headless steel pin |
+| Projectile | 8.2 g, Ø4.9 × 60 mm steel pin |
 | Energy Storage | 2 × 548 J (6200 µF @ 420 V) |
-| Charging System | Dual 500 W flyback converters |
+| Charging System | 2 × 260 W flyback converters |
 | Capacitor Charging time | < 7 s |
-| Peak Discharge Current | ≈ 300 A |
+| Peak Discharge Current | ≈ 200-300 A |
 | Battery | Custom 10S2P Li-ion pack (Samsung 25R) |
 | Controller | ESP32 |
 
@@ -28,7 +28,7 @@ The coilgun relies on several power rails, including:
 
 - A conventional power rail for the MCU and user interface (+12 V, +5 V, +3.3 V),
 - An isolated +12 V supply for capacitor voltage measurements,
-- A 1 kW buck converter supplying both capacitor chargers.
+- A buck converter supplying both flyback capacitor chargers.
 
 The entire system is powered by a custom 10S2P lithium-ion battery pack capable of delivering 20 A continuously.
 

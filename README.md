@@ -9,7 +9,7 @@ A childhood ambition turned into an engineering project focused on high-power el
 
 | Parameter | Value | Comment |
 |:---------|:--------------|:--------------|
-| Maximum Velocity | ~25 m/s (90 km/h) | 1st stage only |
+| Maximum Velocity | ~25 m/s (90 km/h) | 1st stage, not the final coil |
 | Projectile | 8.2 g, Ø4.9 × 60 mm steel pin | - |
 | Energy Storage | 2 × 548 J (6200 µF @ 420 V) | - |
 | Charging System | 2 × 260 W flyback converters | 40 A peak |
@@ -70,12 +70,9 @@ I also printed fully assembled mockups before sending the PCBs for fabrication t
 
 ## Tests
 
-For the moment, tests have only been conducted on the very first version of the launcher :
+For the moment, preliminary tests have only been conducted on the very first version of the solenoid, which is fairly long (60 m) and resistive: a peak current of only 120 A was achieved upon discharge (from 350 V), which already allowed reaching about 90 km/h (2.56 J).
 
 <img width="4000" height="1696" alt="20261219_164009" src="https://github.com/user-attachments/assets/32fe7e81-bf9a-4a54-957e-1ea6b6396531" />
-
-Preliminary 350 V tests reached up to 150 km/h (~5 J) depending on axial projectile placement, before implementing IGBT turn-off control to mitigate suck-back drag, in a single-stage configuration.
-
 
 ## Software
 

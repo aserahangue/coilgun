@@ -1,11 +1,12 @@
 # 2-stage Electromagnetic Launcher
 
+> **Status: in progress.** V1.0 PCBs manufactured; V2.0 in design, with an improved power stage.
+
 <img width="904" height="511" alt="Fusion360 - Coilgun 3D design (left side)" src="https://github.com/user-attachments/assets/cd66c6b0-bbf0-42b3-9d6a-43903eeccddc" />
 
 ## Overview
 
 A childhood ambition turned into an engineering project focused on high-power electronics and embedded systems.
-
 
 | Parameter | Value | Comment |
 |:---------|:--------------|:--------------|
@@ -14,7 +15,7 @@ A childhood ambition turned into an engineering project focused on high-power el
 | Energy Storage | 2 × 548 J (6200 µF @ 420 V) | - |
 | Charging System | 2 × 260 W flyback converters | 40 A peak |
 | Capacitor Charging time | < 5.5 s (25 A) or < 3.4 s (40 A) | - |
-| Peak Discharge Current | ≈ 200-300 A | Unfrozen coil specs |
+| Peak Discharge Current | ≈ 200 A | Unfrozen coil specs |
 | Battery | Custom 10S2P Li-ion pack | Samsung 25R |
 | Controller | ESP32 | - |
 
@@ -48,7 +49,7 @@ I started off by grouping most of the components by function, according to their
 Weeks after, here's how the final PCB looks like:
 <img width="5457" height="2130" alt="PCB_COILGUN_V1 0_RevA" src="https://github.com/user-attachments/assets/04aeb93b-a32d-4603-9c41-8cbdd585af8a" />
 
-**Key challenge:** packing the 420 V / 300 A IGBT stages while balancing creepage, thermals, and EMI around the flyback.<br>
+**Key challenge:** packing the 420 V / 200 A IGBT stages while balancing creepage, thermals, and EMI around the flyback.<br>
 Top & Middle-1 layers are shown below. The only ratsnest lines left visible are those between the board-to-board connectors:
 <img width="2420" height="1059" alt="Top" src="https://github.com/user-attachments/assets/756fa924-9bf4-4522-bda4-f2f60f67deb1" />
 <img width="2420" height="1058" alt="Mid-1" src="https://github.com/user-attachments/assets/bcf9f976-3fc8-4e60-b811-010a56b039d9" />

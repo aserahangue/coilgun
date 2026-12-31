@@ -70,9 +70,11 @@ I also printed fully assembled mockups before sending the PCBs for fabrication t
 
 ## Tests
 
-For the moment, preliminary tests have only been conducted on the very first version of the solenoid, which is fairly long (60 m) and resistive: a peak current of only 120 A was achieved upon discharge (from 350 V), which already allowed reaching about 90 km/h (2.56 J).
+Preliminary tests have so far only used the first solenoid prototype, which is quite long (60 m) and resistive: discharging from 350 V reached a peak of just 120 A, yet still propelled the projectile to ~90 km/h (2.56 J).
 
 <img width="4000" height="1696" alt="20261219_164009" src="https://github.com/user-attachments/assets/32fe7e81-bf9a-4a54-957e-1ea6b6396531" />
+
+A key optimization challenge will be minimizing suck-back by turning off the IGBTs mid-discharge (as the projectile reaches the solenoid's center).
 
 ## Software
 

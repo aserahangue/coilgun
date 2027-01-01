@@ -1,6 +1,6 @@
 # 2-stage Electromagnetic Launcher
 
-> **Status: in progress.** V1.0 PCBs manufactured; V2.0 in design, with an revised power stage.
+> **Status: in progress.** V1.0 PCBs manufactured; V2.0 in design, with a revised power stage.
 
 <img width="904" height="511" alt="Fusion360 - Coilgun 3D design (left side)" src="https://github.com/user-attachments/assets/cd66c6b0-bbf0-42b3-9d6a-43903eeccddc" />
 

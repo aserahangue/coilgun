@@ -8,16 +8,59 @@
 
 A childhood ambition turned into an engineering project focused on high-power electronics and embedded systems.
 
-| Parameter | Value | Comment |
-|:---------|:--------------|:--------------|
-| Maximum Velocity | ~25 m/s (90 km/h) | 1st stage, not the final coil |
-| Projectile | 8.2 g, Ø4.9 × 60 mm steel pin | - |
-| Energy Storage | 2 × 548 J (6200 µF @ 420 V) | - |
-| Charging System | 2 × 260 W flyback converters | 40 A peak |
-| Capacitor Charging time | < 5.5 s (25 A) or < 3.4 s (40 A) | - |
-| Peak Discharge Current | ≈ 200 A | Unfrozen coil specs |
-| Battery | Custom 10S2P Li-ion pack | Samsung 25R |
-| Controller | ESP32 | - |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Parameter</th>
+      <th align="center">V1</th>
+      <th align="center">V2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Maximum velocity</td>
+      <td align="center">~25 m/s (90 km/h)</td>
+      <td align="center">-</td>
+    </tr>
+    <tr>
+      <td>Projectile</td>
+      <td align="center" colspan="2">8.2 g, Ø4.9 × 60 mm steel pin</td>
+    </tr>
+    <tr>
+      <td>Capacitor chargers</td>
+      <td align="center">2 × 260 W flyback</td>
+      <td align="center">1 × 200 W flyback</td>
+    </tr>
+    <tr>
+      <td>Peak charging current</td>
+      <td align="center">40 A</td>
+      <td align="center">20 A</td>
+    </tr>
+    <tr>
+      <td>Energy storage (@ 420 V)</td>
+      <td align="center">2 × 6200 µF (2 × 547 J)</td>
+      <td align="center">4 × 1000 µF (4 × 88 J)</td>
+    </tr>
+    <tr>
+      <td>Charging time per capacitor</td>
+      <td align="center">&lt; 5.5 s</td>
+      <td align="center">&lt; 3.1 s</td>
+    </tr>
+    <tr>
+      <td>Peak discharge current per capacitor</td>
+      <td align="center">≈ 200 A</td>
+      <td align="center">≈ 120 A</td>
+    </tr>
+    <tr>
+      <td>Battery</td>
+      <td align="center" colspan="2">Custom 10S2P Li-ion pack (Samsung 25R)</td>
+    </tr>
+    <tr>
+      <td>Controller</td>
+      <td align="center" colspan="2">ESP32</td>
+    </tr>
+  </tbody>
+</table>
 
 ⚠ For safety reasons, the design files are not publicly available.
 

@@ -24,17 +24,17 @@ A childhood ambition turned into an engineering project focused on high-power el
     </tr>
     <tr>
       <td>Projectile</td>
-      <td align="center" colspan="2">8.2 g, Ø4.9 × 60 mm steel pin</td>
+      <td align="center" colspan="2">8.2 g (Ø4.9 × 60 mm steel pin)</td>
     </tr>
     <tr>
+    <tr>
+      <td>Stages (chargers)</td>
+      <td align="center">2 (2)</td>
+      <td align="center">4 (1)</td>
+    </tr>
       <td>Capacitor chargers</td>
       <td align="center">2 × 260 W flyback</td>
       <td align="center">1 × 200 W flyback</td>
-    </tr>
-    <tr>
-      <td>Peak charging current</td>
-      <td align="center">40 A</td>
-      <td align="center">20 A</td>
     </tr>
     <tr>
       <td>Energy storage (@ 420 V)</td>
@@ -42,18 +42,23 @@ A childhood ambition turned into an engineering project focused on high-power el
       <td align="center">4 × 1000 µF (4 × 88 J)</td>
     </tr>
     <tr>
-      <td>Charging time per capacitor</td>
-      <td align="center">&lt; 5.5 s</td>
-      <td align="center">&lt; 3.1 s</td>
+      <td>Ipeak flyback chargers</td>
+      <td align="center">40 A</td>
+      <td align="center">20 A</td>
     </tr>
     <tr>
-      <td>Peak discharge current per capacitor</td>
+      <td>Charging time</td>
+      <td align="center">&lt; 5.5 s / capa</td>
+      <td align="center">&lt; 3.1 s total</td>
+    </tr>
+    <tr>
+      <td>Ipeak discharge per capacitor</td>
       <td align="center">≈ 200 A</td>
       <td align="center">≈ 120 A</td>
     </tr>
     <tr>
       <td>Battery</td>
-      <td align="center" colspan="2">Custom 10S2P Li-ion pack (Samsung 25R)</td>
+      <td align="center" colspan="2">Custom 10S2P Li-ion pack (Samsung 25R) + BMS</td>
     </tr>
     <tr>
       <td>Controller</td>
